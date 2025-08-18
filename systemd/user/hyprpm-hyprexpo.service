@@ -1,0 +1,13 @@
+[Unit]
+Description=Enable Hyprexpo plugin for Hyprland
+After=graphical.target
+
+[Service]
+Type=oneshot
+Environment=DISPLAY=:0
+Environment=XDG_RUNTIME_DIR=/run/user/$(id -u)
+ExecStart=/usr/bin/bash -c "/usr/bin/hyprpm enable hyprexpo"
+RemainAfterExit=true
+
+[Install]
+WantedBy=default.target

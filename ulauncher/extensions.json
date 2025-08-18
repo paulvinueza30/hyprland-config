@@ -1,0 +1,114 @@
+{
+    "com.github.1jehuang.claude-code-ulauncher-extension": {
+        "id": "com.github.1jehuang.claude-code-ulauncher-extension",
+        "url": "https://github.com/1jehuang/Claude-Code-ULauncher-Extension",
+        "updated_at": "2025-08-11T18:15:58.562644",
+        "last_commit": "fe2352868cd14484a4b34968b2eb32e9a7b3155d",
+        "last_commit_time": "2025-07-28T07:51:57"
+    },
+    "com.github.kcoovi.ulauncher-link-opener": {
+        "id": "com.github.kcoovi.ulauncher-link-opener",
+        "url": "https://github.com/kcoovi/ulauncher-link-opener",
+        "updated_at": "2025-08-11T18:16:36.294371",
+        "last_commit": "3effa8f4167f6b837f78a02f6f98807a218f7d53",
+        "last_commit_time": "2025-06-18T16:03:15"
+    },
+    "com.github.ghostdevv.ulauncher-fw-fanctrl": {
+        "id": "com.github.ghostdevv.ulauncher-fw-fanctrl",
+        "url": "https://github.com/ghostdevv/ulauncher-fw-fanctrl",
+        "updated_at": "2025-08-11T18:17:10.620031",
+        "last_commit": "14440d5c2b66d67b892d9c17ca8cb5db3835b46a",
+        "last_commit_time": "2025-06-17T05:20:51"
+    },
+    "com.github.ooo-w.ulauncher-hypr-window-switcher": {
+        "id": "com.github.ooo-w.ulauncher-hypr-window-switcher",
+        "url": "https://github.com/oOo-w/ulauncher-hypr-window-switcher",
+        "updated_at": "2025-08-11T18:22:32.819037",
+        "last_commit": "d93e781dc3ef363c28168265ca43860e0aedcd19",
+        "last_commit_time": "2025-02-09T12:48:39"
+    },
+    "com.github.abhishekmj303.ulauncher-playerctl": {
+        "id": "com.github.abhishekmj303.ulauncher-playerctl",
+        "url": "https://github.com/abhishekmj303/ulauncher-playerctl",
+        "updated_at": "2025-08-11T18:22:43.127084",
+        "last_commit": "5f52e6c949ee9793ba60b5385df4744b134c3369",
+        "last_commit_time": "2023-06-23T15:13:13"
+    },
+    "com.github.ulauncher.ulauncher-emoji": {
+        "id": "com.github.ulauncher.ulauncher-emoji",
+        "url": "https://github.com/Ulauncher/ulauncher-emoji",
+        "updated_at": "2025-08-11T18:25:00.822602",
+        "last_commit": "af5806625e361ca4519b99755ccf0a557c1e894a",
+        "last_commit_time": "2025-06-03T19:05:58"
+    },
+    "com.github.iboyperson.ulauncher-system": {
+        "id": "com.github.iboyperson.ulauncher-system",
+        "url": "https://github.com/iboyperson/ulauncher-system",
+        "updated_at": "2025-08-11T18:25:47.928476",
+        "last_commit": "7dedd992709fa2297735cddf852404144d4da47c",
+        "last_commit_time": "2023-11-14T16:53:20"
+    },
+    "com.github.brpaz.ulauncher-github": {
+        "id": "com.github.brpaz.ulauncher-github",
+        "url": "https://github.com/brpaz/ulauncher-github",
+        "updated_at": "2025-08-11T18:26:28.436784",
+        "last_commit": "c2a4d8f651c326c13290eb9e28c076f14aaac704",
+        "last_commit_time": "2022-10-15T10:36:52"
+    },
+    "com.github.isacikgoz.ukill": {
+        "id": "com.github.isacikgoz.ukill",
+        "url": "https://github.com/isacikgoz/ukill",
+        "updated_at": "2025-08-11T18:26:56.085677",
+        "last_commit": "bc50d9f41d46b6813a5aeebddd15734dcdb9d8db",
+        "last_commit_time": "2019-05-28T18:30:00"
+    },
+    "com.github.brpaz.ulauncher-file-search": {
+        "id": "com.github.brpaz.ulauncher-file-search",
+        "url": "https://github.com/brpaz/ulauncher-file-search",
+        "updated_at": "2025-08-15T00:38:02.166111",
+        "last_commit": "0ea61c2049b27f1ddfa81d1844876f21dd9d6e7b",
+        "last_commit_time": "2020-07-03T13:30:16"
+    },
+    "com.github.glovecc.ulauncher-github-search": {
+        "id": "com.github.glovecc.ulauncher-github-search",
+        "url": "https://github.com/Glovecc/ulauncher-github-search",
+        "updated_at": "2025-08-15T00:47:06.515638",
+        "last_commit": "ee3ea43e905cf184449c328f0dadaa4395f3ec0c",
+        "last_commit_time": "2022-01-14T13:46:35"
+    },
+    "com.github.mikebarkmin.ulauncher-obsidian": {
+        "id": "com.github.mikebarkmin.ulauncher-obsidian",
+        "url": "https://github.com/mikebarkmin/ulauncher-obsidian",
+        "updated_at": "2025-08-16T15:27:50.239077",
+        "last_commit": "a419cdc5e73453e4b284bb4905448ca60e4a3864",
+        "last_commit_time": "2023-09-12T10:42:25"
+    },
+    "com.github.guhan-sensam.project_launcher": {
+        "id": "com.github.guhan-sensam.project_launcher",
+        "url": "https://github.com/Guhan-SenSam/project_launcher",
+        "updated_at": "2025-08-16T16:06:19.624257",
+        "last_commit": "d3fc59aa073d38e676ff6eb8320e8ea0caaeef30",
+        "last_commit_time": "2025-05-18T13:50:16"
+    },
+    "com.github.hillaryychan.ulauncher-fzf": {
+        "id": "com.github.hillaryychan.ulauncher-fzf",
+        "url": "https://github.com/hillaryychan/ulauncher-fzf",
+        "updated_at": "2025-08-16T16:09:18.077458",
+        "last_commit": "be5571cc3b7598e0b3fad222986274cf168a5761",
+        "last_commit_time": "2025-07-28T10:35:48"
+    },
+    "com.github.ulauncher.ulauncher-timer": {
+        "id": "com.github.ulauncher.ulauncher-timer",
+        "url": "https://github.com/ulauncher/ulauncher-timer",
+        "updated_at": "2025-08-16T16:10:18.828680",
+        "last_commit": "2d3fe82fe1e38670e6eb8887cd2a4b4d1c2baa79",
+        "last_commit_time": "2023-03-25T08:07:41"
+    },
+    "com.github.fisadev.ulauncher-better-file-browser": {
+        "id": "com.github.fisadev.ulauncher-better-file-browser",
+        "url": "https://github.com/fisadev/ulauncher-better-file-browser",
+        "updated_at": "2025-08-16T16:11:32.273872",
+        "last_commit": "8ec8a0dda09e172de62051cd1f251816ce4af368",
+        "last_commit_time": "2019-09-06T19:20:09"
+    }
+}

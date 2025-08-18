@@ -1,0 +1,11 @@
+[Unit]
+Description=Hyprland Wayland Compositor
+After=default.target
+
+[Service]
+ExecStart=/usr/bin/Hyprland
+Restart=always
+Environment=XDG_CURRENT_DESKTOP=Hyprland
+
+[Install]
+WantedBy=default.target

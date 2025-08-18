@@ -1,0 +1,32 @@
+{
+    "0cc0968f-11a4-49ce-adba-af69d0333e4d": {
+        "id": "0cc0968f-11a4-49ce-adba-af69d0333e4d",
+        "name": "Google Search",
+        "keyword": "g",
+        "cmd": "https://google.com/search?q=%s",
+        "icon": "/usr/share/ulauncher/media/google-search-icon.png",
+        "is_default_search": true,
+        "run_without_argument": false,
+        "added": 1754950169.1598575
+    },
+    "82fc052c-ab21-4646-9078-aa6c859b605a": {
+        "id": "82fc052c-ab21-4646-9078-aa6c859b605a",
+        "name": "Wikipedia",
+        "keyword": "wiki",
+        "cmd": "https://en.wikipedia.org/wiki/%s",
+        "icon": "/usr/share/ulauncher/media/wikipedia-icon.png",
+        "is_default_search": true,
+        "run_without_argument": false,
+        "added": 1754950169.1599426
+    },
+    "f47143d4-e53a-426d-8bf7-341f7ada1b0e": {
+        "id": "f47143d4-e53a-426d-8bf7-341f7ada1b0e",
+        "name": "Clipboard History",
+        "keyword": "c",
+        "cmd": "clipman pick --tool=CUSTOM --tool-args=\"tofi -c /home/paulmv/.config/tofi/clipman.conf\"",
+        "icon": "~/Pictures/wallpapers/gt.jpg",
+        "is_default_search": false,
+        "run_without_argument": true,
+        "added": 1755373138.327331
+    }
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=Save session after Hyprland exits
+After=hyprland.service
+
+[Service]
+Type=oneshot
+ExecStart=/home/paulmv/.config/hypr/scripts/persist_session/save_prompt.py
+
+[Install]
+WantedBy=default.target

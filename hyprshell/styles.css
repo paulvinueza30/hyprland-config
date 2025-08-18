@@ -1,0 +1,224 @@
+:root {
+  /* League of Legends Color Palette */
+  --border-color: rgba(12, 45, 78, 0.6); /* Rift blue */
+  --border-color-active: rgba(200, 170, 110, 0.9); /* Championship gold */
+  --bg-color: rgba(10, 15, 25, 0.95); /* Deep Rift darkness */
+  --bg-color-hover: rgba(25, 40, 60, 0.9); /* Magical blue glow */
+  --border-radius: 8px;
+  --border-size: 2px;
+  --border-style: solid;
+  --border-style-secondary: dashed;
+  --text-color: rgba(200, 220, 255, 1); /* Icy blue text */
+  --window-padding: 4px;
+  
+  /* Additional LoL-specific colors */
+  --accent-gold: #c8aa6e;
+  --accent-blue: #0f2027;
+  --magic-glow: rgba(120, 180, 255, 0.3);
+  --champion-select: rgba(50, 100, 150, 0.8);
+}
+
+.window {
+  background: linear-gradient(135deg, var(--bg-color), rgba(15, 32, 39, 0.95));
+  border: var(--border-size) var(--border-style) var(--border-color);
+  border-radius: var(--border-radius);
+  box-shadow: 
+    0 0 20px rgba(120, 180, 255, 0.2),
+    inset 0 1px 0 rgba(200, 170, 110, 0.1);
+  backdrop-filter: blur(10px);
+  position: relative;
+}
+
+.window::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(120, 180, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(200, 170, 110, 0.08) 0%, transparent 50%);
+  border-radius: var(--border-radius);
+  pointer-events: none;
+}
+
+.monitor {
+  border: 1px solid rgba(200, 170, 110, 0.3);
+  background: linear-gradient(45deg, rgba(15, 32, 39, 0.8), rgba(10, 15, 25, 0.8));
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.workspace {
+  background: rgba(25, 40, 60, 0.6);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.workspace:hover {
+  background: var(--champion-select);
+  border-color: var(--accent-gold);
+  box-shadow: 0 0 12px var(--magic-glow);
+}
+
+.workspace.active {
+  background: linear-gradient(135deg, rgba(200, 170, 110, 0.2), rgba(120, 180, 255, 0.15));
+  border-color: var(--border-color-active);
+  box-shadow: 
+    0 0 15px rgba(200, 170, 110, 0.4),
+    inset 0 1px 0 rgba(200, 170, 110, 0.2);
+}
+
+.client {
+  background: rgba(15, 25, 35, 0.8);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: var(--window-padding);
+  transition: all 0.25s ease;
+  color: var(--text-color);
+}
+
+.client:hover {
+  background: var(--bg-color-hover);
+  border-color: rgba(120, 180, 255, 0.6);
+  box-shadow: 0 0 10px var(--magic-glow);
+  transform: translateY(-1px);
+}
+
+.client.active {
+  background: linear-gradient(135deg, rgba(200, 170, 110, 0.15), rgba(15, 32, 39, 0.9));
+  border-color: var(--border-color-active);
+  box-shadow: 
+    0 0 20px rgba(200, 170, 110, 0.3),
+    0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.client-image {
+  border-radius: 4px;
+  border: 1px solid rgba(120, 180, 255, 0.3);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.client-image:hover {
+  border-color: var(--accent-gold);
+  box-shadow: 0 0 12px rgba(200, 170, 110, 0.4);
+}
+
+.launcher {
+  background: linear-gradient(135deg, rgba(10, 15, 25, 0.98), rgba(15, 32, 39, 0.95));
+  border: var(--border-size) var(--border-style) var(--accent-gold);
+  border-radius: var(--border-radius);
+  box-shadow: 
+    0 0 30px rgba(200, 170, 110, 0.3),
+    inset 0 1px 0 rgba(200, 170, 110, 0.1);
+}
+
+.launcher-input {
+  background: rgba(15, 25, 35, 0.9);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  color: var(--text-color);
+  padding: 8px 12px;
+  transition: all 0.3s ease;
+}
+
+.launcher-input:focus {
+  border-color: var(--accent-gold);
+  background: rgba(25, 35, 45, 0.95);
+  box-shadow: 
+    0 0 12px rgba(200, 170, 110, 0.2),
+    inset 0 1px 3px rgba(0, 0, 0, 0.3);
+  outline: none;
+}
+
+.launcher-results {
+  background: rgba(15, 25, 35, 0.8);
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+}
+
+.launcher-item {
+  background: transparent;
+  border-radius: 4px;
+  transition: all 0.25s ease;
+  color: var(--text-color);
+  padding: 6px 10px;
+}
+
+.launcher-item:hover {
+  background: var(--champion-select);
+  box-shadow: 0 0 8px var(--magic-glow);
+}
+
+.launcher-item.selected {
+  background: linear-gradient(90deg, rgba(200, 170, 110, 0.2), rgba(120, 180, 255, 0.15));
+  border-left: 3px solid var(--accent-gold);
+  box-shadow: 0 0 10px rgba(200, 170, 110, 0.3);
+}
+
+.launcher-exec {
+  color: var(--accent-gold);
+  font-weight: 600;
+  text-shadow: 0 0 4px rgba(200, 170, 110, 0.4);
+}
+
+.launcher-key {
+  background: rgba(200, 170, 110, 0.1);
+  border: 1px solid var(--accent-gold);
+  border-radius: 3px;
+  color: var(--accent-gold);
+  padding: 2px 6px;
+  font-size: 0.85em;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.launcher-plugins {
+  border-top: 1px solid var(--border-color);
+  background: rgba(10, 15, 25, 0.6);
+}
+
+.launcher-plugin {
+  background: rgba(15, 25, 35, 0.7);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.launcher-plugin:hover {
+  background: rgba(25, 40, 60, 0.8);
+  border-color: rgba(120, 180, 255, 0.5);
+  box-shadow: 0 0 8px var(--magic-glow);
+}
+
+/* Additional magical effects */
+@keyframes rift-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(120, 180, 255, 0.2); }
+  50% { box-shadow: 0 0 30px rgba(120, 180, 255, 0.4); }
+}
+
+.window:hover {
+  animation: rift-glow 2s ease-in-out infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 25, 35, 0.5);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-gold);
+  border-radius: 3px;
+  box-shadow: 0 0 4px rgba(200, 170, 110, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 170, 110, 0.9);
+}
